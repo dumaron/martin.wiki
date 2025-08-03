@@ -1,3 +1,29 @@
+## 2025-08-03 - Removed "similar transactions" features
+
+<img alt="Screenshot showing the 'similar transactions' tab with a red cross on it to symbolize its removal" src="https://github.com/user-attachments/assets/1ab78638-be9c-421d-b4a8-34c4e810a808" />
+
+
+***=== Why? ===***
+
+Oftentimes the real name of the shop, restaurant or company where I buy stuff is totally different from their "famous" name. As an example, the real name of the IKEA restaurant in Parma is `PARMA FOOD PARMA`, which is terribly generic. This makes it hard to match bank transactions to my YNAB entries, which are usually more idiomatic.
+
+So I thought that showing the previous bank transactions with a similar name, and the description of the YNAB entries they are matched with, would have helped me removing this source of confusion.
+
+I think the assumption still holds, but the definition of "similar name" turned out to be much more complex than I thought. I uses sqlite FTS5 to build an algorithm based on the bank transaction useful words, but after several attempts the results were still unsatisfying to me.
+
+***=== Solution ===***
+
+The feature turned out to be more of a constant frustration than a help, so I just ended up removing it from the code. I will go to the Django admin if I need to do an investigation.
+
+Related PRs:
+- [#16 Remove similar transactions feature completely](https://github.com/dumaron/martin/pull/16)
+
+***=== Notes ===***
+
+I think that maybe I'll have to change approach, using a free-text search like I do right now in Django admin, or building some alternative algorithm based on char diffs.
+
+---
+
 ## 2025-07-26 - Potential duplicate warning
 
 <img alt="Screenshot showing the latest 'Potential duplicate' feature" src="https://github.com/user-attachments/assets/fd148fa1-dcfe-4520-b830-1ae844898dda" />
