@@ -17,6 +17,9 @@ I have extended Martin with some basic GTD functionalities, like:
 
 The implementation is primitive, but will be a good foundation for more reasoning and iterations. 
 
+Related PRs:
+- [#20 Implement GTD system with projects, tasks, and inbox processing](https://github.com/dumaron/martin/pull/20)
+
 ***=== Notes ===***
 
 There are many possible flows I imagine I can benefit from, and a lot of interactions with other parts of Martin... but let's keep feet on the ground. This first iteration is painfully partial, and I had to ship it becase it was taking me too much time to complete a "proper" implementation.
