@@ -1,7 +1,33 @@
+## 2025-09-07 - Basic GTD todo management 
+
+<img alt="Screenshot of the list of projects page, with some fake examples in it" src="https://github.com/user-attachments/assets/ad81370f-71cb-4f71-9545-8a5185c04d2c" />
+
+***=== Why? ===***
+
+I've just moved to my new house which has been renovated in the previous months. And I'll be father in three months. The amount of things I need to take care of is impressive, and often times you just start with the idea of performing a simple task to end up having to live a little odissey on your own - but multiple times a week.
+
+During hard times, I find helpful getting things out of my head and planning them, and I always end up using a partial flavor of GTD. I liked GTD, even though I left it and I don't know if it'll work in my current life. Anyway, I need it some sort of tool to bump my mind into and to help me plan things; Martin can definitely hemp we with that. My hope is that the practice will stick now that I have built myself a tool that is tailored in my tastes and needs - it worked exactly like this last time, with "flow", a MeteorJS tool I used to work on GTD.
+
+***=== Solution ===***
+
+I have extended Martin with some basic GTD functionalities, like:
+- inboxes, pieces of text to remember me of something
+- tasks, generic pieces of text that represent things I'd like to act upon and that need to be performed
+- projects, which are a way to group to tasks into meaningful threads that will bring to an outcome in the real world
+
+The implementation is primitive, but will be a good foundation for more reasoning and iterations. 
+
+***=== Notes ===***
+
+There are many possible flows I imagine I can benefit from, and a lot of interactions with other parts of Martin... but let's keep feet on the ground. This first iteration is painfully partial, and I had to ship it becase it was taking me too much time to complete a "proper" implementation.
+
+Also, Claude played a really negative role in this PR: it builded a lot of code on assumptions which were not wrong, and wrote a lot of useless code. I need to bump up my AI skills, so I started writing down some of the prompts I'm using in the project. I hope to gain some insight on how they could be improved.
+
+---
+
 ## 2025-08-03 - Removed "similar transactions" features
 
 <img alt="Screenshot showing the 'similar transactions' tab with a red cross on it to symbolize its removal" src="https://github.com/user-attachments/assets/1ab78638-be9c-421d-b4a8-34c4e810a808" />
-
 
 ***=== Why? ===***
 
